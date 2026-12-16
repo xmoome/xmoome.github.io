@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.tickto.app",
+        "sha256_cert_fingerprints": ["F9:6F:1D:23:8A:3D:35:52:2A:B9:FD:01:E8:FD:E8:1B:26:F0:04:F5:85:CE:6A:18:4D:71:7C:39:DF:DA:A3:16"]
+      }
+    }]
